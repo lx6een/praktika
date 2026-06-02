@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Парсер маркетплейсов</title>
+    <link rel="stylesheet" href="/web/main.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <header class="header">
+          <h1 class="title">Парсер товаров</h1>
+          <p class="subtitle">Найдем самый дешевый вариант среди выбранных маркетплейсов</p>
+        </header>
+
+        <div class="controls">
+          <label class="field">
+            <span class="label">Товар</span>
+            <input id="query" class="input" type="text" placeholder="Введите название товара" autocomplete="off" />
+          </label>
+
+          <div class="markets">
+            <div class="label">Маркетплейсы</div>
+            <label class="check">
+              <input type="checkbox" id="m-ozon" checked />
+              <span>Ozon</span>
+            </label>
+            <label class="check">
+              <input type="checkbox" id="m-wb" checked />
+              <span>Wildberries</span>
+            </label>
+            <label class="check">
+              <input type="checkbox" id="m-ymarket" checked />
+              <span>Яндекс Маркет</span>
+            </label>
+          </div>
+
+          <button id="btn" class="btn" type="button">Найти товар</button>
+        </div>
+
+        <section id="result" class="result hidden" aria-live="polite"></section>
+      </section>
+    </main>
+
+    <script src="/web/search.js"></script>
+  </body>
+</html>
